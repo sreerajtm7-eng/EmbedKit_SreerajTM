@@ -1,25 +1,18 @@
-# EmbedKit_SreerajTM
+# EmbedKit Assignment
 
 Name: Sreeraj T M
 
-Description:
-Implementation of an 8-byte Ring Buffer (Circular Buffer) in Embedded C.
-
-Features:
-- Buffer Initialization
-- Write Operation
-- Read Operation
-- Empty Check
-- Full Check
-- Count Function
-
-Bonus:
-Uses bitwise wrap-around:
-(index + 1) & (BUFFER_SIZE - 1)
-
-instead of modulo operation.
+Implementation of an 8-byte Ring Buffer using Embedded C.
 
 Files:
 - ringbuf.c
 - ringbuf.h
 - embedded_interview.c
+
+Features:
+- Initialization
+- Read
+- Write
+- Full Check
+- Empty Check
+- Count

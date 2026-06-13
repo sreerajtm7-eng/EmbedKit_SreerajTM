@@ -1,0 +1,38 @@
+/*
+ * ringbuf.h
+ *
+ *  Created on: Jun 12, 2026
+ *      Author: midhu
+ */
+
+#ifndef RINGBUF_H_
+#define RINGBUF_H_
+
+#include <stdint.h>
+
+#define BUFFER_SIZE 8
+
+#define SUCCESS 0
+#define FAILURE -1
+
+typedef struct
+{
+    uint8_t buffer[BUFFER_SIZE];
+    uint8_t head;
+    uint8_t tail;
+    uint8_t count;
+} RingBuffer;
+
+void ringbuf_init(RingBuffer *rb);
+
+int ringbuf_is_empty(RingBuffer *rb);
+
+int ringbuf_is_full(RingBuffer *rb);
+
+uint8_t ringbuf_count(RingBuffer *rb);
+
+int ringbuf_write(RingBuffer *rb, uint8_t data);
+
+int ringbuf_read(RingBuffer *rb, uint8_t *data);
+
+#endif
